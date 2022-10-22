@@ -65,31 +65,31 @@
 &bull; <a href="acestream://5da3c25c14d111cb9c33cf6e0b45b7cab88fe741">M. Deportes 7 720</a><br />
 &bull; <a href="acestream://b779e6056975e3682a804d47cbd5cc806217f64d">M. Deportes 8 720</a></p>
 
-	<p>&bull; <a href="acestream://d4d4200a1e52fc23940b2dde915600af7e9a6b05">DAZN 1 1080</a><br />
-	&bull; <a href="acestream://84af46abab9de02bdd22818747738cfa5438132e">DAZN 1 720</a><br />
-	&bull; <a href="acestream://42fea4e172bf3debe0e004260bdd077fe0b4f58e">DAZN 2 1080</a><br />
-	&bull; <a href="acestream://6709a124e9ec6c95d35496cfa59d8ba24ff2cfaf">DAZN 2 720</a><br />
-	&bull; <a href="acestream://bfbcda5a0999256360ce560caf2a6473aafc3f11">DAZN 3 1080</a><br />
-	&bull; <a href="acestream://a0465ef421f30d0c68ff706654147762ec7b6c03">DAZN 4 1080</a></p>
+<p>&bull; <a href="acestream://d4d4200a1e52fc23940b2dde915600af7e9a6b05">DAZN 1 1080</a><br />
+&bull; <a href="acestream://84af46abab9de02bdd22818747738cfa5438132e">DAZN 1 720</a><br />
+&bull; <a href="acestream://42fea4e172bf3debe0e004260bdd077fe0b4f58e">DAZN 2 1080</a><br />
+&bull; <a href="acestream://6709a124e9ec6c95d35496cfa59d8ba24ff2cfaf">DAZN 2 720</a><br />
+&bull; <a href="acestream://bfbcda5a0999256360ce560caf2a6473aafc3f11">DAZN 3 1080</a><br />
+&bull; <a href="acestream://a0465ef421f30d0c68ff706654147762ec7b6c03">DAZN 4 1080</a></p>
 
-	<p>&bull; <a href="acestream://c372020ed2744033f56548b6beb11a9f3e740f37">DAZN F1 1080 (F&oacute;rmula 1)</a><br />
-	&bull; <a href="acestream://5c2c4c9d12d5ae042d41f886edfd2bfd3cec18a2">DAZN F1 1080 (F&oacute;rmula 1)</a><br />
-	&bull; <a href="acestream://5853ff69c8588fe23ff5555261d4a43e6ad2f1ae">DAZN F1 720 (F&oacute;rmula 1)</a></p>
+<p>&bull; <a href="acestream://c372020ed2744033f56548b6beb11a9f3e740f37">DAZN F1 1080 (F&oacute;rmula 1)</a><br />
+&bull; <a href="acestream://5c2c4c9d12d5ae042d41f886edfd2bfd3cec18a2">DAZN F1 1080 (F&oacute;rmula 1)</a><br />
+&bull; <a href="acestream://5853ff69c8588fe23ff5555261d4a43e6ad2f1ae">DAZN F1 720 (F&oacute;rmula 1)</a></p>
 
-	<p>&bull; <a href="acestream://40da37534656efcc6179c1b7693335d5e8212e43">EuroSport 1 1080</a><br />
-	&bull; <a href="acestream://f8a77a75bf7572e360556339794d3d13fca8caa9">EuroSport 1 720</a><br />
-	&bull; <a href="acestream://1954779c721fc7d87eb6d7df7ab11bf751cebb3b">EuroSport 2 1080</a><br />
-	&bull; <a href="acestream://b12bd6f32bbd53a2bbf182a30549fbdf747235cd">EuroSport 2 720</a></p>
+<p>&bull; <a href="acestream://40da37534656efcc6179c1b7693335d5e8212e43">EuroSport 1 1080</a><br />
+&bull; <a href="acestream://f8a77a75bf7572e360556339794d3d13fca8caa9">EuroSport 1 720</a><br />
+&bull; <a href="acestream://1954779c721fc7d87eb6d7df7ab11bf751cebb3b">EuroSport 2 1080</a><br />
+&bull; <a href="acestream://b12bd6f32bbd53a2bbf182a30549fbdf747235cd">EuroSport 2 720</a></p>
 
-	<p>&bull; <a href="acestream://b8cad4710b1c3b2b84a82c1ece40c08517b8f766">Eurosport 1 HD [DE]</a><br />
-	&bull; <a href="acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6">Eurosport 2 HD [DE]</a></p>
-       </td>
-		<td>
-	<p>&bull; <a href="acestream://52d37ff3be2cbbaba92fb0da2abf7c9c4c4568ca">beIN SPORTS &ntilde;</a></p>
+<p>&bull; <a href="acestream://b8cad4710b1c3b2b84a82c1ece40c08517b8f766">Eurosport 1 HD [DE]</a><br />
+&bull; <a href="acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6">Eurosport 2 HD [DE]</a></p>
+</td>
+<td>
+<p>&bull; <a href="acestream://52d37ff3be2cbbaba92fb0da2abf7c9c4c4568ca">beIN SPORTS &ntilde;</a></p>
 
-	&bull; <a href="acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0">beIN Sports 1 BE</a><br />
-	&bull; <a href="acestream://edb507e38394d614c9ff55805c9d354ae13210bc">beIN Sports 2 BE</a><br />
-	&bull; <a href="acestream://731bd3336ec0986ff9100efe40dbaf1473a22cf8">beIN Sports 3 BE</a></p>
+&bull; <a href="acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0">beIN Sports 1 BE</a><br />
+&bull; <a href="acestream://edb507e38394d614c9ff55805c9d354ae13210bc">beIN Sports 2 BE</a><br />
+&bull; <a href="acestream://731bd3336ec0986ff9100efe40dbaf1473a22cf8">beIN Sports 3 BE</a></p>
 
 <p>&bull; <a href="acestream://39db49bc89dcc3c8797566231f869dca57f1a47e">NBA USA 1 1080</a><br />
 &bull; <a href="acestream://f1c84ec8ea0c0bfff8a24272b66c64354a522110">NBA USA 2 1080</a></p>
@@ -127,7 +127,6 @@
 &bull; <a href="acestream://56bb17b376ec52b5e58679d87ed2bd9e70be2175">Sport Tv 1 1080</a><br />
 &bull; <a href="acestream://b402a5fc3d93860c7f4a9c46463ff5469b6436f6">Sport Tv 2 1080</a><br />
 &bull; <a href="acestream://3c81c395fc9385c650e0fba8c286935c594f7e1a">Sport Tv 3 1080</a></p>
-
 
 &bull; <a href="acestream://a7319ebd54cb1db9a9db1574929ca8d305a323d3">RTL+ Sport Event 1 DE</a><br />
 &bull; <a href="acestream://e360a96fb4bbe1cb8a7862a6514c4c284eeec466">RTL+ Sport Event 2 DE</a><br />
