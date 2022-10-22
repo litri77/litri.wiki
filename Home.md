@@ -91,81 +91,81 @@
 	&bull; <a href="acestream://edb507e38394d614c9ff55805c9d354ae13210bc">beIN Sports 2 BE</a><br />
 	&bull; <a href="acestream://731bd3336ec0986ff9100efe40dbaf1473a22cf8">beIN Sports 3 BE</a></p>
 
-    <p>&bull; <a href="acestream://39db49bc89dcc3c8797566231f869dca57f1a47e">NBA USA 1 1080</a><br />
-	&bull; <a href="acestream://f1c84ec8ea0c0bfff8a24272b66c64354a522110">NBA USA 2 1080</a></p>
+<p>&bull; <a href="acestream://39db49bc89dcc3c8797566231f869dca57f1a47e">NBA USA 1 1080</a><br />
+&bull; <a href="acestream://f1c84ec8ea0c0bfff8a24272b66c64354a522110">NBA USA 2 1080</a></p>
 
-    <p>&bull; <a href="acestream://2492f8aa7cd7c4800e7b22c4ecba05e34c18be00">ESPN ARGENTINA</a><br />
-	&bull; <a href="acestream://b9fdac2069dae003e7a2ea94bc3a069b28fb7e1e">ESPN3 ARGENTINA</a><br />
-	&bull; <a href="acestream://9a8c5485a38e9399e81b3eed23e588946946039f">FOX 3 ARGENTINA</a><br />
-	&bull; <a href="acestream://f3f14b89eb62839f97153593432370b5bd61a5df">DIRECTV ECUADOR</a><br />
-	&bull; <a href="acestream://2492f8aa7cd7c4800e7b22c4ecba05e34c18be00">ESPN URUGUAY</a><br />
-	&bull; <a href="acestream://e40b29774fdfd953751a71f5695f647726623b9d">ESPN2 URUGUAY</a><br />
-	&bull; <a href="acestream://b97f5975dbd067655432512d4693b417bc85a714">ESPN3 URUGUAY</a><br />
-	&bull; <a href="acestream://9c3feb380cd9bcf9dcb7a9454ca8eb7962201612">ESPN EXTRA URUGUAY</a><br />
+<p>&bull; <a href="acestream://2492f8aa7cd7c4800e7b22c4ecba05e34c18be00">ESPN ARGENTINA</a><br />
+&bull; <a href="acestream://b9fdac2069dae003e7a2ea94bc3a069b28fb7e1e">ESPN3 ARGENTINA</a><br />
+&bull; <a href="acestream://9a8c5485a38e9399e81b3eed23e588946946039f">FOX 3 ARGENTINA</a><br />
+&bull; <a href="acestream://f3f14b89eb62839f97153593432370b5bd61a5df">DIRECTV ECUADOR</a><br />
+&bull; <a href="acestream://2492f8aa7cd7c4800e7b22c4ecba05e34c18be00">ESPN URUGUAY</a><br />
+&bull; <a href="acestream://e40b29774fdfd953751a71f5695f647726623b9d">ESPN2 URUGUAY</a><br />
+&bull; <a href="acestream://b97f5975dbd067655432512d4693b417bc85a714">ESPN3 URUGUAY</a><br />
+&bull; <a href="acestream://9c3feb380cd9bcf9dcb7a9454ca8eb7962201612">ESPN EXTRA URUGUAY</a><br />
 
-    <p>&bull; <a href="acestream://4b4907de51ec11087d4bed5876f2a0c68264f442">ESPN USA 1080</a><br />
-	&bull; <a href="acestream://664eb5fe460b96941aed633959a845b185cd8394">ESPN 2 USA 1080</a><br />
-	&bull; <a href="acestream://c9c062941fbecb16ce29437f346ea7177d720898">FOX SPORTS USA 1080</a><br />
-	&bull; <a href="acestream://cba8d369eac629b577750edb90370cd1c5fb03b7">FOX SPORTS 2 USA 1080</a></p>
+<p>&bull; <a href="acestream://4b4907de51ec11087d4bed5876f2a0c68264f442">ESPN USA 1080</a><br />
+&bull; <a href="acestream://664eb5fe460b96941aed633959a845b185cd8394">ESPN 2 USA 1080</a><br />
+&bull; <a href="acestream://c9c062941fbecb16ce29437f346ea7177d720898">FOX SPORTS USA 1080</a><br />
+&bull; <a href="acestream://cba8d369eac629b577750edb90370cd1c5fb03b7">FOX SPORTS 2 USA 1080</a></p>
 
-	&bull; <a href="acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c">Sky Sports Arena UK</a><br />
-	&bull; <a href="acestream://8d976b2a90dce3b57ed094bd8a6152335c66bbc9">Sky Sports Premier League</a><br />
-    &bull; <a href="acestream://8dbe2d515e9131fa311353537736f8c94be9b26d">Sky Sports Football UK</a><br />
-    &bull; <a href="acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e">Sky Sports Main Event UK</a><br />
-    &bull; <a href="acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e">Sky Sports Plus UK</a></p>
+&bull; <a href="acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c">Sky Sports Arena UK</a><br />
+&bull; <a href="acestream://8d976b2a90dce3b57ed094bd8a6152335c66bbc9">Sky Sports Premier League</a><br />
+&bull; <a href="acestream://8dbe2d515e9131fa311353537736f8c94be9b26d">Sky Sports Football UK</a><br />
+&bull; <a href="acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e">Sky Sports Main Event UK</a><br />
+&bull; <a href="acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e">Sky Sports Plus UK</a></p>
 
-    <p>&bull; <a href="acestream://efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b">BT Sport&nbsp;1&nbsp; UK 1080</a><br />
-	&bull; <a href="acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801">BT Sport 2&nbsp; UK 1080</a><br />
-	&bull; <a href="acestream://5f966c123759de46dff29c379266b7a403452033">BT Sport 3&nbsp; UK 1080</a><br />
-	&bull; <a href="acestream://fc5089d8e1519872fdf951779ccbca913acc9bce">BT Sport 4&nbsp; UK 1080</a></p>
+<p>&bull; <a href="acestream://efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b">BT Sport&nbsp;1&nbsp; UK 1080</a><br />
+&bull; <a href="acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801">BT Sport 2&nbsp; UK 1080</a><br />
+&bull; <a href="acestream://5f966c123759de46dff29c379266b7a403452033">BT Sport 3&nbsp; UK 1080</a><br />
+&bull; <a href="acestream://fc5089d8e1519872fdf951779ccbca913acc9bce">BT Sport 4&nbsp; UK 1080</a></p>
       
-    <p>&bull; <a href="acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565">Premier Sports 1 UK</a><br />
-    &bull; <a href="acestream://4903ca695edb64bc72ae29eb85a5333ba0139537">Premier Sports 2 UK</a></p>
-			</td>
-			<td>
-			<br />	
-	&bull; <a href="acestream://56bb17b376ec52b5e58679d87ed2bd9e70be2175">Sport Tv 1 1080</a><br />
-	&bull; <a href="acestream://b402a5fc3d93860c7f4a9c46463ff5469b6436f6">Sport Tv 2 1080</a><br />
-	&bull; <a href="acestream://3c81c395fc9385c650e0fba8c286935c594f7e1a">Sport Tv 3 1080</a></p>
+<p>&bull; <a href="acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565">Premier Sports 1 UK</a><br />
+&bull; <a href="acestream://4903ca695edb64bc72ae29eb85a5333ba0139537">Premier Sports 2 UK</a></p>
+</td>
+<td>
+<br />	
+&bull; <a href="acestream://56bb17b376ec52b5e58679d87ed2bd9e70be2175">Sport Tv 1 1080</a><br />
+&bull; <a href="acestream://b402a5fc3d93860c7f4a9c46463ff5469b6436f6">Sport Tv 2 1080</a><br />
+&bull; <a href="acestream://3c81c395fc9385c650e0fba8c286935c594f7e1a">Sport Tv 3 1080</a></p>
 
 
-    &bull; <a href="acestream://a7319ebd54cb1db9a9db1574929ca8d305a323d3">RTL+ Sport Event 1 DE</a><br />
-	&bull; <a href="acestream://e360a96fb4bbe1cb8a7862a6514c4c284eeec466">RTL+ Sport Event 2 DE</a><br />
-    &bull; <a href="acestream://8b3c5f9ec938c3d3950bc4c989428d266bd4bd5b">RTL+ Sport Event 3 DE</a><br />
-    &bull; <a href="acestream://784da1ced871f6d3f6bf25f29664bfd39f6130a6">RTL+ Sport Event 4 DE</a><br />
-    &bull; <a href="acestream://81284e9a279ee23cbc4a7400bd9531f127d20fe5">RTL+ Sport Event 5 DE</a><br />
-	&bull; <a href="acestream://c065ab169f75ced1d34fbcab6b84a5fa4ca73e30">RTL+ Sport Event 6 DE</a></p>
+&bull; <a href="acestream://a7319ebd54cb1db9a9db1574929ca8d305a323d3">RTL+ Sport Event 1 DE</a><br />
+&bull; <a href="acestream://e360a96fb4bbe1cb8a7862a6514c4c284eeec466">RTL+ Sport Event 2 DE</a><br />
+&bull; <a href="acestream://8b3c5f9ec938c3d3950bc4c989428d266bd4bd5b">RTL+ Sport Event 3 DE</a><br />
+&bull; <a href="acestream://784da1ced871f6d3f6bf25f29664bfd39f6130a6">RTL+ Sport Event 4 DE</a><br />
+&bull; <a href="acestream://81284e9a279ee23cbc4a7400bd9531f127d20fe5">RTL+ Sport Event 5 DE</a><br />
+&bull; <a href="acestream://c065ab169f75ced1d34fbcab6b84a5fa4ca73e30">RTL+ Sport Event 6 DE</a></p>
 
-    &bull; <a href="acestream://36cad67fed5a739757a9db844a551aa845a8d51b">Eleven Sports 1 BE</a><br />
-	&bull; <a href="acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce">Eleven Sports 2 BE</a><br />
-    &bull; <a href="acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e">Eleven Sports 3 BE</a><br />
-    &bull; <a href="acestream://0f32c0131a2d9444996410801f4e18b04384db98">Eleven Sports 4 BE</a><br />
-    &bull; <a href="acestream://4dbe63b44fc4f439f5b634c0d2aa7e0cccad808a">Eleven Sports 5 BE</a><br />
-	&bull; <a href="acestream://50b6d2b5fd59fefb9f4fd2176994d418f2b94a80">Eleven Sports 6 BE</a></p>
+&bull; <a href="acestream://36cad67fed5a739757a9db844a551aa845a8d51b">Eleven Sports 1 BE</a><br />
+&bull; <a href="acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce">Eleven Sports 2 BE</a><br />
+&bull; <a href="acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e">Eleven Sports 3 BE</a><br />
+&bull; <a href="acestream://0f32c0131a2d9444996410801f4e18b04384db98">Eleven Sports 4 BE</a><br />
+&bull; <a href="acestream://4dbe63b44fc4f439f5b634c0d2aa7e0cccad808a">Eleven Sports 5 BE</a><br />
+&bull; <a href="acestream://50b6d2b5fd59fefb9f4fd2176994d418f2b94a80">Eleven Sports 6 BE</a></p>
 
-	&bull; <a href="acestream://7ac2d74ef6df9d15012992d7e0e635a95f58c652">Eleven Sports 1 PL 4K</a><br />
-	&bull; <a href="acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00">Eleven Sports 1 PL</a><br />
-	&bull; <a href="acestream://54a4a28882d3cae1ca19de5d4b022ebea40351f9">Eleven Sports 2 PL</a><br />
-    &bull; <a href="acestream://b146ee4b6e16c9df58e27bd02ffd6cea840ff212">Eleven Sports 3 PL</a><br />
-	&bull; <a href="acestream://458a0ddd7d193f6d2750cd14d03a47f47a808e09">Eleven Sports 4 PL</a></p>
+&bull; <a href="acestream://7ac2d74ef6df9d15012992d7e0e635a95f58c652">Eleven Sports 1 PL 4K</a><br />
+&bull; <a href="acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00">Eleven Sports 1 PL</a><br />
+&bull; <a href="acestream://54a4a28882d3cae1ca19de5d4b022ebea40351f9">Eleven Sports 2 PL</a><br />
+&bull; <a href="acestream://b146ee4b6e16c9df58e27bd02ffd6cea840ff212">Eleven Sports 3 PL</a><br />
+&bull; <a href="acestream://458a0ddd7d193f6d2750cd14d03a47f47a808e09">Eleven Sports 4 PL</a></p>
 
-	&bull; <a href="acestream://b99278331ad806f1463fcd3bf53befa5530d86da">Setanta Sport 1</a><br />
-	&bull; <a href="acestream://8b70ef2d42e2adac57e90f68847eadfc356c04d2">Setanta Sport 1</a><br />
-    &bull; <a href="acestream://9b8feebaf07ced9351ad88da77ef617f82626c4b">Setanta Sport 2</a><br />
-	&bull; <a href="acestream://02ab7a40891a8cc1aa7e29e0eff279abc4a4188e">Setanta Sport 2</a></p>
+&bull; <a href="acestream://b99278331ad806f1463fcd3bf53befa5530d86da">Setanta Sport 1</a><br />
+&bull; <a href="acestream://8b70ef2d42e2adac57e90f68847eadfc356c04d2">Setanta Sport 1</a><br />
+&bull; <a href="acestream://9b8feebaf07ced9351ad88da77ef617f82626c4b">Setanta Sport 2</a><br />
+&bull; <a href="acestream://02ab7a40891a8cc1aa7e29e0eff279abc4a4188e">Setanta Sport 2</a></p>
 	
-	<p>&bull; <a href="acestream://49c35606668ebf7a895434ec4c9243a163d87718">GOL PLAY 1080</a><br />
-	&bull; <a href="acestream://a537d162cb8c5cfa72c09be09ecac69e2f2cc535">tdp 1080</a><br />
-	&bull; <a href="acestream://65c141632af256d70da66c767ba74360042b4396">Bar&ccedil;a 720</a><br />
-	&bull; <a href="acestream://b41d52a733be6f4709db3bdf33e260de2b67d27a">LA 1 1080</a><br />
-	&bull; <a href="acestream://e8eec35f4662be1af96963245bfa88fb7d0242c4">CUATRO 1080</a><br />
-	&bull; <a href="acestream://cbf281d5e481697aa4184fe1de5e069928c95057">Telecinco 1080</a><br />
-	&bull; <a href="acestream://3441c0e7a316b4e19b818f546aaa480cfa90bd83">Telecinco 720<//a><br />
-    &bull; <a href="acestream://5c267a00f264736c1d47c1cc3e754447ca8f770c">BeMad 1080</a></p>
+<p>&bull; <a href="acestream://49c35606668ebf7a895434ec4c9243a163d87718">GOL PLAY 1080</a><br />
+&bull; <a href="acestream://a537d162cb8c5cfa72c09be09ecac69e2f2cc535">tdp 1080</a><br />
+&bull; <a href="acestream://65c141632af256d70da66c767ba74360042b4396">Bar&ccedil;a 720</a><br />
+&bull; <a href="acestream://b41d52a733be6f4709db3bdf33e260de2b67d27a">LA 1 1080</a><br />
+&bull; <a href="acestream://e8eec35f4662be1af96963245bfa88fb7d0242c4">CUATRO 1080</a><br />
+&bull; <a href="acestream://cbf281d5e481697aa4184fe1de5e069928c95057">Telecinco 1080</a><br />
+&bull; <a href="acestream://3441c0e7a316b4e19b818f546aaa480cfa90bd83">Telecinco 720<//a><br />
+&bull; <a href="acestream://5c267a00f264736c1d47c1cc3e754447ca8f770c">BeMad 1080</a></p>
 
-			</td>
-		</tr>
-	</tbody>
+</td>
+</tr>
+</tbody>
 </table>
 
 <h3><strong><small><em>NOTA: Los canales s&oacute;lo estar&aacute;n activos el tiempo que dure el evento.</em></small></strong></h3>
