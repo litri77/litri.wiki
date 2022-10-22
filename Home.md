@@ -1,70 +1,69 @@
-const html = `<!DOCTYPE html>
 <body>
 <h3><strong><a href="https://www.marca.com/programacion-tv.html" target="_top">GUIA DEPORTIVA</a>&nbsp;(ver horarios y canales)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<a href="https://y892839d.github.io/y892839d/channels.html" target="_top">+ CANALES ACESTREAM</a>&nbsp; &nbsp; </strong></h3>
 
 <table border="1" cellpadding="5" cellspacing="0" style="background-color:#e6e6fa; border-style:hidden">
-	<tbody>
-		<tr>
-			<td>
-	<p>&bull; <a href="acestream://167e3b44a520cd76d4372f6d30fe6d7ccd524175">M. LaLiga 1080 Multi (SAT)</a><br />
-	&bull; <a href="acestream://684e5c085484e8ea79858713eeb7a3668baca29e">M. LaLiga 1080 Multi (FIBRA)</a><br />
-	&bull; <a href="acestream://c22bfcc2a70b2a3f447d9b30c52e617946b03888">M. LaLiga 1080 (FIBRA)</a><br />
-	&bull; <a href="acestream://df139bbcd7ae6825b46d5955c52d639f1215346a">M. LaLiga 720 (FIBRA)</a><br />
-	&bull; <a href="acestream://4229d640fecf3c0897674241bcf851b67f4310e3">M. LaLiga 2 1080</a><br />
-    &bull; <a href="acestream://a92af592ba7f8f2f087ee34b91662db47705ca52">M. LaLiga 2 720</a></p>
+<tbody>
+<tr>
+<td>
+<p>&bull; <a href="acestream://167e3b44a520cd76d4372f6d30fe6d7ccd524175">M. LaLiga 1080 Multi (SAT)</a><br />
+&bull; <a href="acestream://684e5c085484e8ea79858713eeb7a3668baca29e">M. LaLiga 1080 Multi (FIBRA)</a><br />
+&bull; <a href="acestream://c22bfcc2a70b2a3f447d9b30c52e617946b03888">M. LaLiga 1080 (FIBRA)</a><br />
+&bull; <a href="acestream://df139bbcd7ae6825b46d5955c52d639f1215346a">M. LaLiga 720 (FIBRA)</a><br />
+&bull; <a href="acestream://4229d640fecf3c0897674241bcf851b67f4310e3">M. LaLiga 2 1080</a><br />
+&bull; <a href="acestream://a92af592ba7f8f2f087ee34b91662db47705ca52">M. LaLiga 2 720</a></p>
 
-	<p>&bull; <a href="acestream://df98650743f24a245c44cdf2851e57078f4c487a">DAZN LaLiga 1080 Multi (SAT)</a><br />
-	&bull; <a href="acestream://fee5612d57824b6e8db780f210ec54093056dc3a">DAZN LaLiga 1080 Multi (FIBRA)</a><br />
-    &bull; <a href="acestream://c35d2207792128fc0ae49c40e885c463f664dbce">DAZN LaLiga 720 (FIBRA)</a><br />
-    &bull; <a href="acestream://1124d4366348b76a755710c8d0d5728e39d0095c">DAZN LaLiga 2 720</a></p>
+<p>&bull; <a href="acestream://df98650743f24a245c44cdf2851e57078f4c487a">DAZN LaLiga 1080 Multi (SAT)</a><br />
+&bull; <a href="acestream://fee5612d57824b6e8db780f210ec54093056dc3a">DAZN LaLiga 1080 Multi (FIBRA)</a><br />
+&bull; <a href="acestream://c35d2207792128fc0ae49c40e885c463f664dbce">DAZN LaLiga 720 (FIBRA)</a><br />
+&bull; <a href="acestream://1124d4366348b76a755710c8d0d5728e39d0095c">DAZN LaLiga 2 720</a></p>
  
-    <p>&bull; <a href="acestream://01b333b9369c662775902638ef8cffac346a0f61">LaLiga Tv Bar 1080</a><br />
-	&bull; <a href="acestream://fce88ddb0aca4a0869ecd23bdf0bddc288d95260">LaLiga Tv Bar 720</a></p>
+<p>&bull; <a href="acestream://01b333b9369c662775902638ef8cffac346a0f61">LaLiga Tv Bar 1080</a><br />
+&bull; <a href="acestream://fce88ddb0aca4a0869ecd23bdf0bddc288d95260">LaLiga Tv Bar 720</a></p>
 
-	<p>&bull; <a href="acestream://d4fa689e575f7626c8b136c9ad8685b945d3cccf">LaLiga Smartbank 1080</a><br />
-	&bull; <a href="acestream://24b85e8cdd5031e6752a8da2d1c8bbee19b0b3b3">LaLiga Smartbank 720</a><br />
-	&bull; <a href="acestream://d475208e72b5a343080afa0724c7b7c42264b9a0">LaLiga Smartbank 2 1080</a><br />
-	&bull; <a href="acestream://1000c018cf4afb7357f10e438e966d23340e4295">LaLiga Smartbank 3 720</a></p>
+<p>&bull; <a href="acestream://d4fa689e575f7626c8b136c9ad8685b945d3cccf">LaLiga Smartbank 1080</a><br />
+&bull; <a href="acestream://24b85e8cdd5031e6752a8da2d1c8bbee19b0b3b3">LaLiga Smartbank 720</a><br />
+&bull; <a href="acestream://d475208e72b5a343080afa0724c7b7c42264b9a0">LaLiga Smartbank 2 1080</a><br />
+&bull; <a href="acestream://1000c018cf4afb7357f10e438e966d23340e4295">LaLiga Smartbank 3 720</a></p>
 			
-	<p>&bull; <a href="acestream://aedf221240a0f8513d90b555bf1b6e5306ac1e76">M.L. Campeones 1080 Multi</a><br />
-	&bull; <a href="acestream://539fcb64c4e3f1fd1d06dd8a80e4e00116d1c01b">M.L. Campeones 1080</a><br />
-	&bull; <a href="acestream://f8d89bf80b813631e6eb85fc8c185b00fe9ab88d">M.L. Campeones 720</a><br />
-	&bull; <a href="acestream://9b76d0739f87555ccd3f42fc8e548762a0b94c28">M.L. Campeones 2 1080</a><br />
-	&bull; <a href="acestream://04b36c831975b5514b63d6aaa97962bc2a495dd3">M.L. Campeones 2 720</a><br />
-	&bull; <a href="acestream://f2b785193cfa99c581287be39e2fb5a73827957b">M.L. Campeones 3 1080</a><br />
-	&bull; <a href="acestream://f588f41735c0c8ec0c412ef25ca5e5ac3b3626b9">M.L. Campeones 3 720</a><br />
-	&bull; <a href="acestream://8a9018cccaa36014ab0f050e5132d5ee264f7737">M.L. Campeones 4 720</a><br />
-	&bull; <a href="acestream://662cceb5a2b23f2150172df24247fa220d8d95d4">M.L. Campeones 5 720</a><br />
-	&bull; <a href="acestream://a2e878fbab5dff0e2cda01e74a88c7b32eb67913">M.L. Campeones 6 720</a><br />
-	&bull; <a href="acestream://8ab70e161ad1d9a3ed76db91b84b2ae55e16103f">M.L. Campeones 7 720</a><br />
-	&bull; <a href="acestream://fdd9e3660059051660dbd7857443c2b807f258d0">M.L. Campeones 8 720</a><br />
-	&bull; <a href="acestream://69c95dc47b35dde559a6ef025c1b91c89646a17f">M.L. Campeones 9 720</a><br />
-	&bull; <a href="acestream://df67afe5c5f5e82a3ae629d126727b006b65e676">M.L. Campeones 10 720</a><br />
-	&bull; <a href="acestream://57e284a3c13100baeff7a88dc50949585c9f1277">M.L. Campeones 11 720</a><br />
-	&bull; <a href="acestream://33369549c635dabdb78b95c478c21fcc9e4ee854">M.L. Campeones 12 720</a></p>
+<p>&bull; <a href="acestream://aedf221240a0f8513d90b555bf1b6e5306ac1e76">M.L. Campeones 1080 Multi</a><br />
+&bull; <a href="acestream://539fcb64c4e3f1fd1d06dd8a80e4e00116d1c01b">M.L. Campeones 1080</a><br />
+&bull; <a href="acestream://f8d89bf80b813631e6eb85fc8c185b00fe9ab88d">M.L. Campeones 720</a><br />
+&bull; <a href="acestream://9b76d0739f87555ccd3f42fc8e548762a0b94c28">M.L. Campeones 2 1080</a><br />
+&bull; <a href="acestream://04b36c831975b5514b63d6aaa97962bc2a495dd3">M.L. Campeones 2 720</a><br />
+&bull; <a href="acestream://f2b785193cfa99c581287be39e2fb5a73827957b">M.L. Campeones 3 1080</a><br />
+&bull; <a href="acestream://f588f41735c0c8ec0c412ef25ca5e5ac3b3626b9">M.L. Campeones 3 720</a><br />
+&bull; <a href="acestream://8a9018cccaa36014ab0f050e5132d5ee264f7737">M.L. Campeones 4 720</a><br />
+&bull; <a href="acestream://662cceb5a2b23f2150172df24247fa220d8d95d4">M.L. Campeones 5 720</a><br />
+&bull; <a href="acestream://a2e878fbab5dff0e2cda01e74a88c7b32eb67913">M.L. Campeones 6 720</a><br />
+&bull; <a href="acestream://8ab70e161ad1d9a3ed76db91b84b2ae55e16103f">M.L. Campeones 7 720</a><br />
+&bull; <a href="acestream://fdd9e3660059051660dbd7857443c2b807f258d0">M.L. Campeones 8 720</a><br />
+&bull; <a href="acestream://69c95dc47b35dde559a6ef025c1b91c89646a17f">M.L. Campeones 9 720</a><br />
+&bull; <a href="acestream://df67afe5c5f5e82a3ae629d126727b006b65e676">M.L. Campeones 10 720</a><br />
+&bull; <a href="acestream://57e284a3c13100baeff7a88dc50949585c9f1277">M.L. Campeones 11 720</a><br />
+&bull; <a href="acestream://33369549c635dabdb78b95c478c21fcc9e4ee854">M.L. Campeones 12 720</a></p>
 
-	<p>&bull; <a href="acestream://4f945b0ba4206fa2676b61e9eaa465ac3dcc8122">M. Golf 1080</a></p>
-	</td>
-	<td>
-    <p>&bull; <a href="acestream://5a4740c357c425f930b68e2859ec46ac2204d572">EVENTO 4K (pruebas)</a><br />
-    &bull; <a href="acestream://6b7cdac10ea811b0ce1f8a660eb93da8784aa073">EVENTO 2K (pruebas)</a><br />
-    &bull; <a href="acestream://23e5a75b8cbd6db63ed608f7b3da1383ee6ba301">EVENTO DEL MOMENTO 1</a><br />
-    &bull; <a href="acestream://bc04ba376d2b410b3890f7991412f51bc26852f4">EVENTO DEL MOMENTO 2</a><br />
-	&bull; <a href="acestream://7edb9f13ab3db3c2dadf631d2999309abaa2d3b2">EVENTO DEL MOMENTO 3</a></p>
+<p>&bull; <a href="acestream://4f945b0ba4206fa2676b61e9eaa465ac3dcc8122">M. Golf 1080</a></p>
+</td>
+<td>
+<p>&bull; <a href="acestream://5a4740c357c425f930b68e2859ec46ac2204d572">EVENTO 4K (pruebas)</a><br />
+&bull; <a href="acestream://6b7cdac10ea811b0ce1f8a660eb93da8784aa073">EVENTO 2K (pruebas)</a><br />
+&bull; <a href="acestream://23e5a75b8cbd6db63ed608f7b3da1383ee6ba301">EVENTO DEL MOMENTO 1</a><br />
+&bull; <a href="acestream://bc04ba376d2b410b3890f7991412f51bc26852f4">EVENTO DEL MOMENTO 2</a><br />
+&bull; <a href="acestream://7edb9f13ab3db3c2dadf631d2999309abaa2d3b2">EVENTO DEL MOMENTO 3</a></p>
 
-	<p>&bull; <a href="acestream://069431a1199eb2545a14c0a724095e57bdc58e9c">#Vamos 1080</a><br />
-	&bull; <a href="acestream://0e18315b703248bb01eab6b9d3f0cb2cd893601f">#Vamos 720</a><br />
-	&bull; <a href="acestream://864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2">#0 de Movistar 1080</a></p>
+<p>&bull; <a href="acestream://069431a1199eb2545a14c0a724095e57bdc58e9c">#Vamos 1080</a><br />
+&bull; <a href="acestream://0e18315b703248bb01eab6b9d3f0cb2cd893601f">#Vamos 720</a><br />
+&bull; <a href="acestream://864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2">#0 de Movistar 1080</a></p>
 
-    <p>&bull; <a href="acestream://49acacbbbcf33be6e843958ceedc7da8dd4f1486">M. Deportes 1080</a><br />
-	&bull; <a href="acestream://e5fa927d9a017f4523fdb62774a0aec457985bfa">M. Deportes 720</a><br />
-	&bull; <a href="acestream://c47f756750190e4b2a9eefe8afdac48a2203b8d6">M. Deportes 2 1080</a><br />
-	&bull; <a href="acestream://85bd65161dfd8c4033194da3c978c0450c9111db">M. Deportes 3 1080</a><br />
-	&bull; <a href="acestream://0c8935087510ee1c5117243a6cc46f9d6d795faf">M. Deportes 4 720</a><br />
-	&bull; <a href="acestream://478833f6390f04e95c6d94180a784b78ad540d2f">M. Deportes 5 720</a><br />
-	&bull; <a href="acestream://b779e6056975e3682a804d47cbd5cc806217f64d">M. Deportes 6 720</a><br />
-	&bull; <a href="acestream://5da3c25c14d111cb9c33cf6e0b45b7cab88fe741">M. Deportes 7 720</a><br />
-	&bull; <a href="acestream://b779e6056975e3682a804d47cbd5cc806217f64d">M. Deportes 8 720</a></p>
+<p>&bull; <a href="acestream://49acacbbbcf33be6e843958ceedc7da8dd4f1486">M. Deportes 1080</a><br />
+&bull; <a href="acestream://e5fa927d9a017f4523fdb62774a0aec457985bfa">M. Deportes 720</a><br />
+&bull; <a href="acestream://c47f756750190e4b2a9eefe8afdac48a2203b8d6">M. Deportes 2 1080</a><br />
+&bull; <a href="acestream://85bd65161dfd8c4033194da3c978c0450c9111db">M. Deportes 3 1080</a><br />
+&bull; <a href="acestream://0c8935087510ee1c5117243a6cc46f9d6d795faf">M. Deportes 4 720</a><br />
+&bull; <a href="acestream://478833f6390f04e95c6d94180a784b78ad540d2f">M. Deportes 5 720</a><br />
+&bull; <a href="acestream://b779e6056975e3682a804d47cbd5cc806217f64d">M. Deportes 6 720</a><br />
+&bull; <a href="acestream://5da3c25c14d111cb9c33cf6e0b45b7cab88fe741">M. Deportes 7 720</a><br />
+&bull; <a href="acestream://b779e6056975e3682a804d47cbd5cc806217f64d">M. Deportes 8 720</a></p>
 
 	<p>&bull; <a href="acestream://d4d4200a1e52fc23940b2dde915600af7e9a6b05">DAZN 1 1080</a><br />
 	&bull; <a href="acestream://84af46abab9de02bdd22818747738cfa5438132e">DAZN 1 720</a><br />
